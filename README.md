@@ -1,18 +1,23 @@
-# Functional buffering by bacterial generalists associated with coral holobiont thermotolerance
+# Functional buffering potential of generalist-rich microbiomes is associated with coral thermotolerance
 
 ## Overview
-This repository contains the custom R scripts and metadata necessary to reproduce the analysis presented in our paper. 
 
-## Directory Structure
-The repository is organized by figure numbers corresponding to the manuscript to ensure transparency and reproducibility:
+This repository contains the R scripts, supporting metadata, and reproducibility documentation used for the statistical analyses and figure generation associated with the manuscript:
 
-*   `Statistical analysis R scripts/` : Contains all the customized R scripts used for statistical analyses and figure generation.
-    *   `Fig.1/` : Scripts for physiological data analysis (Figure 1).
-    *   `Fig.2/` : Scripts for baseline microbiome architectures, niche breadth, and Functional Redundancy Index (FRI) (Figure 2).
-    *   `Fig.3/` : Scripts for functional reorganization, Functional Retention Rate (FRR) (Figure 3).
-    *   `Supplementary Figures/` : Scripts for supplementary analyses.
+**“Functional buffering potential of generalist-rich microbiomes is associated with coral thermotolerance.”**
 
-*   `Metadata_SampleKey.xlsx` : A comprehensive sample key explicitly mapping all raw bioinformatic output IDs (e.g., restI1A) to the standardized Sample IDs used in the manuscript (e.g., IT-C1).
+
+## Repository Structure
+
+The repository is organized according to the analyses and figures in the revised manuscript:
+
+- `Fig.1/`: Scripts for environmental temperature and coral physiological analyses presented in Figure 1.
+- `Fig.2/`: Scripts for baseline microbiome structure, niche breadth, generalist classification, and Functional Redundancy Index (FRI) analyses presented in Figure 2.
+- `Fig.3/`: Scripts for experimental microbial community analyses, Functional Retention Rate (FRR), and microbiome–thermotolerance associations presented in Figure 3.
+- `Supplementary Figures/`: Scripts used to generate supplementary figures and associated statistical analyses.
+- `Tank Effect Assessment/`: Diagnostic analyses evaluating potential tank effects in the heat-stress experiment.
+- `Bacterial metagenomic data/`: Supporting scripts associated with the processing and organization of bacterial metagenomic outputs.
+- `Metadata_SampleKey.csv`: Sample metadata linking bioinformatic sample identifiers to the standardized sample IDs used in the manuscript.
 
 ## Data Availability
 *   **Raw Sequence Data**: All raw metagenomic FASTQ files have been deposited in the NCBI Sequence Read Archive (SRA) under BioProject accession number **PRJNA1474294**.

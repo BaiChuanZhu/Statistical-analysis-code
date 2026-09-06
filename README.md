@@ -16,7 +16,6 @@ The repository is organized according to the analyses and figures in the revised
 - `Fig.3/`: Scripts for experimental microbial community analyses, Functional Retention Rate (FRR), and microbiome–thermotolerance associations presented in Figure 3.
 - `Supplementary Figures/`: Scripts used to generate supplementary figures and associated statistical analyses.
 - `Tank Effect Assessment/`: Diagnostic analyses evaluating potential tank effects in the heat-stress experiment.
-- `Bacterial metagenomic data/`: Supporting scripts associated with the processing and organization of bacterial metagenomic outputs.
 - `Metadata_SampleKey.csv`: Sample metadata linking bioinformatic sample identifiers to the standardized sample IDs used in the manuscript.
 
 ## Data Availability

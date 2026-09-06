@@ -1,0 +1,5 @@
+"Level","Comparison","F","P_value"
+"Genus","Four experimental groups",2.77788292587288,0.0659
+"Genus","Habitat",7.51661084500413,0.0093
+"KO","Four experimental groups",0.997395768878888,0.4252
+"KO","Habitat",0.212671564519224,0.6504

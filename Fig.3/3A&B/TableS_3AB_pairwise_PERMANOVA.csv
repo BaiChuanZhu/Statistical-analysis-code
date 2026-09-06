@@ -1,0 +1,5 @@
+"Level","Comparison","R2","pseudo_F","P_raw","P_adj_BH"
+"Genus","Intertidal (Control vs Heat)",0.0597868647793799,0.635886295774319,0.6584,0.9883
+"Genus","Subtidal (Control vs Heat)",0.0166311339882466,0.169124064865887,0.9883,0.9883
+"KO","Intertidal (Control vs Heat)",0.0570524746719276,0.605044004459079,0.6236,0.6236
+"KO","Subtidal (Control vs Heat)",0.0686714803269187,0.737349698589968,0.5406,0.6236

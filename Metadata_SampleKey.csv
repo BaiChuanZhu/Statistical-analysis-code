@@ -1,0 +1,82 @@
+﻿Raw_Sample_ID_in_Figshare,Paper_Sample_ID,Group_Description
+restI1,IT1,Intertidal
+restI2,IT2,Intertidal
+restI3,IT3,Intertidal
+restI5,IT4,Intertidal
+restI6,IT5,Intertidal
+restI7,IT6,Intertidal
+restI8,IT7,Intertidal
+restI9,IT8,Intertidal
+restI10,IT9,Intertidal
+restI11,IT10,Intertidal
+restI12,IT11,Intertidal
+restI13,IT12,Intertidal
+restI14,IT13,Intertidal
+restI15,IT14,Intertidal
+restI16,IT15,Intertidal
+restI17,IT16,Intertidal
+restI18,IT17,Intertidal
+restI19,IT18,Intertidal
+restI21,IT19,Intertidal
+restI22,IT20,Intertidal
+restI23,IT21,Intertidal
+restI24,IT22,Intertidal
+restI25,IT23,Intertidal
+restI26,IT24,Intertidal
+restI27,IT25,Intertidal
+restI28,IT26,Intertidal
+restI29,IT27,Intertidal
+restI1A,IT-C1,Intertidal Control
+restI2A,IT-C2,Intertidal Control
+restI3A,IT-C3,Intertidal Control
+restI4A,IT-C4,Intertidal Control
+restI5A,IT-C5,Intertidal Control
+restI6A,IT-C6,Intertidal Control
+restI1H,IT-H1,Intertidal Heat
+restI2H,IT-H2,Intertidal Heat
+restI3H,IT-H3,Intertidal Heat
+restI4H,IT-H4,Intertidal Heat
+restI5H,IT-H5,Intertidal Heat
+restI6H,IT-H6,Intertidal Heat
+restS1,ST1,Subtidal
+restS2,ST2,Subtidal
+restS3,ST3,Subtidal
+restS4,ST4,Subtidal
+restS5,ST5,Subtidal
+restS6,ST6,Subtidal
+restS7,ST7,Subtidal
+restS8,ST8,Subtidal
+restS9,ST9,Subtidal
+restS10,ST10,Subtidal
+restS11,ST11,Subtidal
+restS12,ST12,Subtidal
+restS13,ST13,Subtidal
+restS14,ST14,Subtidal
+restS15,ST15,Subtidal
+restS16,ST16,Subtidal
+restS17,ST17,Subtidal
+restS18,ST18,Subtidal
+restS19,ST19,Subtidal
+restS20,ST20,Subtidal
+restS21,ST21,Subtidal
+restS22,ST22,Subtidal
+restS23,ST23,Subtidal
+restS24,ST24,Subtidal
+restS25,ST25,Subtidal
+restS26,ST26,Subtidal
+restS27,ST27,Subtidal
+restS28,ST28,Subtidal
+restS29,ST29,Subtidal
+restS30,ST30,Subtidal
+restS1A,ST-C1,Subtidal Control
+restS2A,ST-C2,Subtidal Control
+restS3A,ST-C3,Subtidal Control
+restS4A,ST-C4,Subtidal Control
+restS5A,ST-C5,Subtidal Control
+restS6A,ST-C6,Subtidal Control
+restS1H,ST-H1,Subtidal Heat
+restS2H,ST-H2,Subtidal Heat
+restS3H,ST-H3,Subtidal Heat
+restS4H,ST-H4,Subtidal Heat
+restS5H,ST-H5,Subtidal Heat
+restS6H,ST-H6,Subtidal Heat

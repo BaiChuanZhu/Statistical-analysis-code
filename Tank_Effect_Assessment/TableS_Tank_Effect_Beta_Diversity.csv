@@ -1,0 +1,5 @@
+"Level","Treatment","Number_of_samples","Number_of_tanks","Tank_PERMANOVA_R_squared","Tank_PERMANOVA_pseudo_F","Tank_PERMANOVA_P_value","Tank_PERMDISP_P_value","Decision_criterion","Tank_effect_decision"
+"Genus","Control",12,3,0.143908,0.791237,0.6344,0.4066,"P >= 0.25","Not retained (P >= 0.25)"
+"Genus","Heat",12,3,0.125441,0.837829,0.6231,0.6879,"P >= 0.25","Not retained (P >= 0.25)"
+"KO","Control",12,3,0.164699,0.853209,0.5219,0.2505,"P >= 0.25","Not retained (P >= 0.25)"
+"KO","Heat",12,3,0.129742,1.01236,0.4018,0.7618,"P >= 0.25","Not retained (P >= 0.25)"

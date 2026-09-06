@@ -1,0 +1,2 @@
+"Response","Number_of_samples","Number_of_tanks","Tank_variance","Tank_LRT_chisq","Tank_P_value","Decision_criterion","Tank_effect_decision"
+"Fv/Fm",138,6,0,0,1,"P >= 0.25","Not retained (P >= 0.25)"

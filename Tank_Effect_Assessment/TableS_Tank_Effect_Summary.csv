@@ -1,0 +1,8 @@
+"Endpoint","Level","Treatment","Method","Number_of_samples","Number_of_tanks","Effect_metric","Effect_size","Test_statistic","P_value","Diagnostic_P_value","Decision_criterion","Tank_effect_decision"
+"Fv/Fm","Physiology","All","LMM random-effect LRT",138,6,"Tank variance",0,0,1,NA,"P >= 0.25","Not retained (P >= 0.25)"
+"Shannon diversity","Genus","All","LMM random-effect LRT",24,6,"Tank variance",0,0,1,NA,"P >= 0.25","Not retained (P >= 0.25)"
+"Shannon diversity","KO","All","LMM random-effect LRT",24,6,"Tank variance",0.0590102,0.0673132,0.79529,NA,"P >= 0.25","Not retained (P >= 0.25)"
+"Bray-Curtis dissimilarity","Genus","Control","PERMANOVA",12,3,"Tank R2",0.143908,0.791237,0.6344,0.4066,"P >= 0.25","Not retained (P >= 0.25)"
+"Bray-Curtis dissimilarity","Genus","Heat","PERMANOVA",12,3,"Tank R2",0.125441,0.837829,0.6231,0.6879,"P >= 0.25","Not retained (P >= 0.25)"
+"Bray-Curtis dissimilarity","KO","Control","PERMANOVA",12,3,"Tank R2",0.164699,0.853209,0.5219,0.2505,"P >= 0.25","Not retained (P >= 0.25)"
+"Bray-Curtis dissimilarity","KO","Heat","PERMANOVA",12,3,"Tank R2",0.129742,1.01236,0.4018,0.7618,"P >= 0.25","Not retained (P >= 0.25)"
